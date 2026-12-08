@@ -1,6 +1,6 @@
 # PR: escolher as duas branches
 
-Extensão para Chrome que agiliza a abertura de pull requests no GitHub.
+Extensão para o navegador que agiliza a abertura de pull requests no GitHub.
 
 ## O que faz
 
