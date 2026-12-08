@@ -1,0 +1,6 @@
+{
+  "manifest_version": 3,
+  "name": "PR: escolher as duas branches",
+  "version": "1.2",
+  "content_scripts": [{ "matches": ["https://github.com/*"], "js": ["content.js"] }]
+}
